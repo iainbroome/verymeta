@@ -23,8 +23,11 @@
 }
 
 :root {
-  --brand: #4f47da;        /* background, dividers, bullets, logo */
-  --brand-text: #4f47da;   /* links and text backgrounds: 6.5:1 on white, 5.8:1 on grey, passes AA */
+  color-scheme: light;
+  --bg: #fff;
+  --brand: #4f47da;        /* dividers, bullets, logo */
+  --brand-text: #4f47da;   /* links: 6.5:1 on white, 5.8:1 on grey, passes AA */
+  --brand-box: #4f47da;    /* Kind words box, white text on it: 6.5:1 */
   --grey-box: #f0f4f5;
   --text: #000;
   --muted: #666;
@@ -34,6 +37,32 @@
   --pad: 1.5rem;              /* padding inside each block */
   --font: "Atkinson Hyperlegible Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
     Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+/* ---------- Dark mode ----------
+ * Follows the system setting unless the visitor picks one with the toggle,
+ * which sets data-theme="light" or "dark" on <html>. */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14141c;
+  --brand: #a9a4ff;        /* 8.2:1 on the dark background */
+  --brand-text: #a9a4ff;   /* links: 8.2:1 on background, 7.0:1 on dark grey boxes */
+  --grey-box: #23232f;
+  --text: #ececf1;         /* 15.6:1 */
+  --muted: #a6a6b4;        /* 7.6:1 */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #14141c;
+    --brand: #a9a4ff;        /* 8.2:1 on the dark background */
+    --brand-text: #a9a4ff;   /* links: 8.2:1 on background, 7.0:1 on dark grey boxes */
+    --grey-box: #23232f;
+    --text: #ececf1;         /* 15.6:1 */
+    --muted: #a6a6b4;        /* 7.6:1 */
+  }
 }
 
 *,
@@ -50,7 +79,7 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background-color: #fff;
+  background-color: var(--bg);
   color: var(--text);
   font-family: var(--font);
   font-size: 1rem;
@@ -93,10 +122,56 @@ img {
   border: 0;
 }
 
+/* Logo: one image per theme */
+.logo-dark { display: none; }
+:root[data-theme="dark"] .logo-light { display: none; }
+:root[data-theme="dark"] .logo-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .logo-light { display: none; }
+  :root:not([data-theme="light"]) .logo-dark { display: block; }
+}
+
+/* Light/dark toggle, top right of the page */
+.theme-toggle {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 2px solid var(--brand);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--brand);
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--grey-box);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--brand-text);
+  outline-offset: 3px;
+}
+
+.theme-toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle[aria-pressed="true"] .icon-sun { display: block; }
+.theme-toggle[aria-pressed="true"] .icon-moon { display: none; }
+
 /* ---------- Page frame ---------- */
 
 .sheet {
-  background: #fff;
+  position: relative;
+  background: var(--bg);
 }
 
 .column {
@@ -125,7 +200,7 @@ img {
 }
 
 .block--brand {
-  background: var(--brand-text);
+  background: var(--brand-box);
   border-radius: var(--radius);
   color: #fff;
 }
@@ -199,7 +274,10 @@ strong {
   height: 1rem;
   border: 0;
   margin: 0;
-  background: url("../assets/images/divider.svg") 50% 50% / auto 100.1% repeat-x;
+  /* SVG used as a mask so the colour follows --brand in light and dark mode */
+  background: var(--brand);
+  -webkit-mask: url("../assets/images/divider.svg") 50% 50% / auto 100.1% repeat-x;
+  mask: url("../assets/images/divider.svg") 50% 50% / auto 100.1% repeat-x;
 }
 
 .block--divider-lg {
@@ -277,7 +355,9 @@ strong {
   flex: 0 0 0.703125rem;
   height: 1.5rem;
   margin-right: 0.625rem;
-  background: url("../assets/images/bullet.svg") 0 60% / contain no-repeat;
+  background: var(--brand);
+  -webkit-mask: url("../assets/images/bullet.svg") 0 60% / contain no-repeat;
+  mask: url("../assets/images/bullet.svg") 0 60% / contain no-repeat;
 }
 
 /* About photo */

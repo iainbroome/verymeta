@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light only">
+  <meta name="color-scheme" content="light dark">
   <title>Very Meta – Iain Broome’s freelance content design studio</title>
   <meta name="description" content="Very Meta is the content design and copywriting studio of Sheffield-based freelance content designer, Iain Broome.">
   <meta name="theme-color" content="#4f47da">
+  <script>
+    /* Apply a saved light/dark choice before the page draws, so it doesn't flash */
+    try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
   <link rel="canonical" href="https://verymeta.com/">
   <link rel="icon" href="assets/images/favicon.png">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
@@ -65,6 +69,11 @@
   </script>
 </head>
 <body>
+<button class="theme-toggle" type="button" aria-pressed="false" hidden>
+  <span class="visually-hidden">Dark mode</span>
+  <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g></svg>
+</button>
 <div class="site">
   <main class="sheet">
     <div class="column">
@@ -73,7 +82,8 @@
       <header class="block">
         <h1 class="visually-hidden">Very Meta: freelance content design by Iain Broome</h1>
         <a class="logo" href="https://verymeta.com/">
-          <img src="assets/images/logo.png" alt="Very Meta home" width="80" height="44">
+          <img class="logo-light" src="assets/images/logo.png" alt="Very Meta home" width="80" height="44">
+          <img class="logo-dark" src="assets/images/logo-dark.png" alt="Very Meta home" width="80" height="44">
         </a>
         <div class="intro">
           <p>I’m Iain Broome and Very Meta is my freelance content design studio. I’ve been writing and designing with words for more than 20 years. I’m currently working on a new digital service for NHS England through the team at TPXimpact.</p>
@@ -396,7 +406,8 @@
       <!-- Footer -->
       <footer class="block footer">
         <a class="logo" href="https://verymeta.com/">
-          <img src="assets/images/logo.png" alt="Very Meta home" width="80" height="44">
+          <img class="logo-light" src="assets/images/logo.png" alt="Very Meta home" width="80" height="44">
+          <img class="logo-dark" src="assets/images/logo-dark.png" alt="Very Meta home" width="80" height="44">
         </a>
         <p>Very Meta is the freelance home of content designer, Iain Broome (👋). I’m currently using my 20+ years’ experience on projects that aim to make public sector services better.</p>
         <p><strong>Email:</strong> <a href="mailto:iain@verymeta.com">iain@verymeta.com</a><br>
@@ -409,6 +420,34 @@
     </div>
   </main>
 </div>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* Light/dark toggle: remembers the choice; otherwise follows the system setting */
+  (function () {
+    var root = document.documentElement;
+    var button = document.querySelector(".theme-toggle");
+    var themeColor = document.querySelector('meta[name="theme-color"]');
+    var systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+
+    function isDark() {
+      return root.dataset.theme ? root.dataset.theme === "dark" : systemDark.matches;
+    }
+    function update() {
+      var dark = isDark();
+      button.setAttribute("aria-pressed", dark ? "true" : "false");
+      themeColor.setAttribute("content", dark ? "#14141c" : "#4f47da");
+    }
+
+    button.hidden = false;
+    button.addEventListener("click", function () {
+      root.dataset.theme = isDark() ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+      update();
+    });
+    systemDark.addEventListener("change", update);
+    update();
+  })();
+</script>
 </body>
 </html>
