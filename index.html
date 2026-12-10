@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,11 +19,50 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="800">
-  <meta property="og:url" content="https://verymeta.com">
+  <meta property="og:url" content="https://verymeta.com/">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://verymeta.com/#business",
+    "name": "Very Meta",
+    "legalName": "Very Meta Limited",
+    "description": "Very Meta is the content design and copywriting studio of Sheffield-based freelance content designer, Iain Broome.",
+    "url": "https://verymeta.com/",
+    "logo": "https://verymeta.com/assets/images/logo.png",
+    "image": "https://verymeta.com/assets/images/share.jpg",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "Companies House company number",
+      "value": "09075707"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Sheffield",
+      "addressCountry": "GB"
+    },
+    "areaServed": "GB",
+    "knowsAbout": ["Content design", "Content strategy", "UX writing", "Plain English", "Clear language", "User research"],
+    "founder": {
+      "@type": "Person",
+      "@id": "https://verymeta.com/#iain",
+      "name": "Iain Broome",
+      "jobTitle": "Freelance content designer",
+      "sameAs": [
+        "https://www.linkedin.com/in/iainbroome/",
+        "https://bsky.app/profile/iainbroome.com"
+      ]
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/iainbroome/",
+      "https://bsky.app/profile/iainbroome.com"
+    ]
+  }
+  </script>
 </head>
 <body>
 <div class="site">
@@ -32,7 +71,7 @@
 
       <!-- Intro -->
       <header class="block">
-        <h1 class="visually-hidden">Very Meta</h1>
+        <h1 class="visually-hidden">Very Meta: freelance content design by Iain Broome</h1>
         <a class="logo" href="https://verymeta.com/">
           <img src="assets/images/logo.png" alt="Very Meta home" width="80" height="44">
         </a>
@@ -48,7 +87,10 @@
       <!-- Bluesky card -->
       <section class="block block--grey card">
         <div class="card__avatar">
-          <img src="assets/images/avatar.jpg" alt="Iain Broome avatar selfie" width="103" height="103" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="assets/images/avatar-240.webp 240w, assets/images/avatar-480.webp 480w, assets/images/avatar-720.webp 720w" sizes="(max-width: 736px) calc(100vw - 4rem), 8rem">
+            <img src="assets/images/avatar-480.jpg" alt="Iain Broome avatar selfie" width="480" height="480" loading="lazy">
+          </picture>
         </div>
         <div class="card__body prose">
           <p><strong>Follow me on Bluesky</strong><br>
@@ -122,7 +164,10 @@
 
       <section class="block">
         <div class="photo">
-          <img src="assets/images/about.jpg" alt="Iain Broome headshot with an office background behind him. He is wearing a black t-shirt, glasses and a smile that suggests he may be tired of trying to take a good profile picture. In the background, slightly out of focus, there are shelves with books and other bits." title="Content designer, Iain Broome from Very Meta" width="2131" height="1197" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="assets/images/about-720.webp 720w, assets/images/about-1080.webp 1080w, assets/images/about-1600.webp 1600w" sizes="(max-width: 736px) calc(100vw - 2rem), 36rem">
+            <img src="assets/images/about-1080.jpg" alt="Iain Broome headshot with an office background behind him. He is wearing a black t-shirt, glasses and a smile that suggests he may be tired of trying to take a good profile picture. In the background, slightly out of focus, there are shelves with books and other bits." title="Content designer, Iain Broome from Very Meta" width="1080" height="607" loading="lazy">
+          </picture>
         </div>
         <div class="prose">
           <p>I am a freelance content designer and I founded Very Meta in 2017. Since then, I’ve worked on projects for a diverse collection of lovely clients. Most recently, I’ve taken senior and lead content design roles working on projects typically in the public and charity sectors.</p>

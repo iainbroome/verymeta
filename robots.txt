@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /README.md
+Disallow: /CLAUDE.md
+
+Sitemap: https://verymeta.com/sitemap.xml
