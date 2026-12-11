@@ -4,7 +4,7 @@ Single-page static site for Very Meta, Iain Broome's freelance content design st
 
 ## Files
 - `index.html` – the whole page
-- `css/style.css` – all styles
+- `css/style.css` – all styles. When you change it, bump the `?v=` date on its link in `index.html` so browsers fetch the new version
 - `assets/images/` – logo, photos, icons, divider SVG
 - `fonts/` – self-hosted Atkinson Hyperlegible Next (variable woff2, SIL OFL)
 - `CNAME` – custom domain for GitHub Pages. Don't delete or rename it.
