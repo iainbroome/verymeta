@@ -364,24 +364,59 @@ strong {
   margin-bottom: 0;
 }
 
-/* Client list with dot bullets */
-.dots li {
-  display: flex;
-  list-style: none;
+/* Clients grouped by sector, shown as tags */
+.sector + .sector {
+  margin-top: 2rem;
 }
 
-.dots li + li {
-  margin-top: 0.5rem;
+.sector h3 {
+  position: relative;
+  padding-left: 1.333rem;
+  margin-bottom: 0.75rem;
 }
 
-.dots li::before {
+.sector h3::before {
   content: "";
-  flex: 0 0 0.703125rem;
+  position: absolute;
+  left: 0;
+  top: 0.1875rem;
+  width: 0.703125rem;
   height: 1.5rem;
-  margin-right: 0.625rem;
   background: var(--brand);
-  -webkit-mask: url("../assets/images/bullet.svg") 0 60% / contain no-repeat;
-  mask: url("../assets/images/bullet.svg") 0 60% / contain no-repeat;
+  -webkit-mask: url("../assets/images/bullet.svg") center / contain no-repeat;
+  mask: url("../assets/images/bullet.svg") center / contain no-repeat;
+}
+
+.sector__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.75rem;
+  height: 1.75rem;
+  padding: 0 0.5rem;
+  border-radius: 0.875rem;
+  margin-left: 0.25rem;
+  vertical-align: 0.125rem;
+  background: var(--brand-box);
+  color: #fff;
+  font-size: 0.875rem;
+  line-height: 1;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chips li {
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.25rem;
+  background: var(--grey-box);
+  line-height: 1.5rem;
 }
 
 /* About photo */
@@ -445,10 +480,6 @@ strong {
 
   .extras.columns {
     gap: 1.5rem;
-  }
-
-  .dots.columns {
-    gap: 0.5rem;
   }
 
   .card__avatar {
