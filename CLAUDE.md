@@ -5,17 +5,17 @@ Single-page static site for Very Meta, Iain Broome's freelance content design st
 ## Files
 - `index.html` – the whole page
 - `css/style.css` – all styles
-- `assets/images/` – logo, photos, icons, divider and bullet SVGs
+- `assets/images/` – logo, photos, icons, divider SVG
 - `fonts/` – self-hosted Atkinson Hyperlegible Next (variable woff2, SIL OFL)
 - `CNAME` – custom domain for GitHub Pages. Don't delete or rename it.
 
 ## Working on it
 - `git pull` before starting: changes are also pushed from elsewhere.
-- Preview with `python3 -m http.server 8000` and open http://localhost:8000. Opening `index.html` directly (file://) hides the squiggle dividers and bullets, because they are CSS masks.
+- Preview with `python3 -m http.server 8000` and open http://localhost:8000. Opening `index.html` directly (file://) hides the squiggle dividers, because they are CSS masks.
 - Show Iain the change and get his OK before pushing, since a push is a live release.
 
 ## House rules
-- **Colour:** brand colour is `#4f47da` (`--brand` / `--brand-text` in `style.css`). Use it for links, accents, dividers, bullets and coloured boxes. Don't introduce other accent colours without asking.
+- **Colour:** brand colour is `#4f47da` (`--brand` / `--brand-text` in `style.css`). Use it for links, accents, dividers and coloured boxes. Don't introduce other accent colours without asking.
 - **Dark mode:** every colour comes from the CSS variables at the top of `style.css`, with dark values under `[data-theme="dark"]` and the `prefers-color-scheme` block (keep the two in sync). The toggle sets `data-theme` and saves it in localStorage. Check new colours pass AA in both modes; dark links use `#a9a4ff`.
 - **Font:** Atkinson Hyperlegible Next, self-hosted from `fonts/`. Never link Google Fonts or any other font CDN.
 - **Accessibility:** must meet WCAG 2.2 AA. Text contrast at least 4.5:1, a sensible heading order (one hidden H1, then H2 sections), descriptive alt text and link names. Run axe-core at desktop and 375px widths after changes and fix anything it flags.
