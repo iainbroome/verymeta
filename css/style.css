@@ -25,7 +25,7 @@
 :root {
   color-scheme: light;
   --bg: #fff;
-  --brand: #4f47da;        /* dividers, bullets, logo */
+  --brand: #4f47da;        /* dividers, logo */
   --brand-text: #4f47da;   /* links: 6.5:1 on white, 5.8:1 on grey, passes AA */
   --brand-box: #4f47da;    /* Kind words box, white text on it: 6.5:1 */
   --grey-box: #f0f4f5;
@@ -370,21 +370,7 @@ strong {
 }
 
 .sector h3 {
-  position: relative;
-  padding-left: 1.333rem;
   margin-bottom: 0.75rem;
-}
-
-.sector h3::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.1875rem;
-  width: 0.703125rem;
-  height: 1.5rem;
-  background: var(--brand);
-  -webkit-mask: url("../assets/images/bullet.svg") center / contain no-repeat;
-  mask: url("../assets/images/bullet.svg") center / contain no-repeat;
 }
 
 .sector__count {
