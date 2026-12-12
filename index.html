@@ -12,22 +12,21 @@
     try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
   <link rel="canonical" href="https://verymeta.com/">
-  <link rel="icon" href="assets/images/favicon.png">
-  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="icon" href="/assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
 
-  <meta property="og:site_name" content="Very Meta – Iain Broome’s freelance content design studio">
+  <meta property="og:site_name" content="Very Meta">
   <meta property="og:title" content="Very Meta – Iain Broome’s freelance content design studio">
   <meta property="og:type" content="website">
   <meta property="og:description" content="Very Meta is the content design and copywriting studio of Sheffield-based freelance content designer, Iain Broome.">
   <meta property="og:image" content="https://verymeta.com/assets/images/share.jpg">
-  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="800">
   <meta property="og:url" content="https://verymeta.com/">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=2026-12-11">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=2026-12-12">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -66,109 +65,79 @@
       "https://bsky.app/profile/iainbroome.com"
     ]
   }
-  </script>
-</head>
+  </script></head>
 <body>
+<a class="skip-link" href="#content">Skip to content</a>
 <button class="theme-toggle" type="button" aria-pressed="false" hidden>
   <span class="visually-hidden">Dark mode</span>
   <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
   <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g></svg>
 </button>
 <div class="site">
-  <main class="sheet">
+  <div class="sheet">
     <div class="column">
 
-      <!-- Intro -->
-      <header class="block">
-        <h1 class="visually-hidden">Very Meta: freelance content design by Iain Broome</h1>
-        <a class="logo" href="https://verymeta.com/">
-          <img class="logo-light" src="assets/images/logo.png" alt="Very Meta home" width="80" height="44">
-          <img class="logo-dark" src="assets/images/logo-dark.png" alt="Very Meta home" width="80" height="44">
+      <header class="block masthead">
+        <a class="logo" href="/">
+          <img class="logo-light" src="/assets/images/logo.png" alt="Very Meta home" width="80" height="44">
+          <img class="logo-dark" src="/assets/images/logo-dark.png" alt="Very Meta home" width="80" height="44">
         </a>
+        <nav class="nav" aria-label="Main">
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/projects/">Projects</a></li>
+            <li><a href="/clients/">Clients</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main id="content">
+      <h1 class="visually-hidden">Very Meta: freelance content design by Iain Broome</h1>
+      <section class="block intro-block">
+        <div class="intro-avatar">
+          <picture>
+            <source type="image/webp" srcset="/assets/images/avatar-240.webp 240w, /assets/images/avatar-480.webp 480w" sizes="7.5rem">
+            <img src="/assets/images/avatar-480.jpg" alt="Iain Broome" width="480" height="480">
+          </picture>
+        </div>
         <div class="intro">
           <p>I’m Iain Broome and Very Meta is my freelance content design studio. I’ve been writing and designing with words for more than 20 years. I’m currently working on a new digital service for NHS England through the team at TPXimpact.</p>
           <p class="intro__contact">Email: <a href="mailto:iain@verymeta.com">iain@verymeta.com</a><br>
           LinkedIn: <a href="https://www.linkedin.com/in/iainbroome/">@iainbroome</a></p>
         </div>
-      </header>
-
-      <div class="block"><hr class="divider"></div>
-
-      <!-- Bluesky card -->
-      <section class="block block--grey card">
-        <div class="card__avatar">
-          <picture>
-            <source type="image/webp" srcset="assets/images/avatar-240.webp 240w, assets/images/avatar-480.webp 480w, assets/images/avatar-720.webp 720w" sizes="(max-width: 736px) calc(100vw - 4rem), 8rem">
-            <img src="assets/images/avatar-480.jpg" alt="Iain Broome avatar selfie" width="480" height="480" loading="lazy">
-          </picture>
-        </div>
-        <div class="card__body prose">
-          <p><strong>Follow me on Bluesky</strong><br>
-          Like most sensible people, I stopped using Twitter some time ago and now post on Bluesky. There are plenty of other content and design folk that you can follow there too.</p>
-          <p><a class="button" href="https://bsky.app/profile/iainbroome.com">Follow @iainbroome.com on Bluesky</a></p>
-        </div>
       </section>
 
       <div class="block"><hr class="divider"></div>
 
-      <!-- Recent projects -->
-      <div class="block"><h2>Recent projects</h2></div>
+      <section class="block" aria-labelledby="recent">
+        <h2 id="recent">Recent projects</h2>
+        <ul class="teasers">
+          <li><a href="/projects/#content-design-leadership-for-a-new-public-body">Content design leadership for a new public body</a><span class="teasers__client">Infected Blood Compensation Authority (IBCA)</span></li>
+          <li><a href="/projects/#mobile-ux-content-for-a-haemophilia-research-programme">Mobile UX content for a haemophilia research programme</a><span class="teasers__client">Novo Nordisk</span></li>
+          <li><a href="/projects/#clear-language-guide-to-accessible-outdoor-spaces">Clear language guide to accessible outdoor spaces</a><span class="teasers__client">The Wildlife Trusts</span></li>
+          <li><a href="/projects/#content-strategy-for-a-brand-new-area-of-gov-uk">Content strategy for a brand new area of GOV.UK</a><span class="teasers__client">Department for Levelling Up, Housing and Communities (now MHCLG)</span></li>
+          <li><a href="/projects/#redesigning-the-local-plan-making-process">Redesigning the local plan-making process</a><span class="teasers__client">Department for Levelling Up, Housing and Communities (now MHCLG)</span></li>
+        </ul>
+        <p class="more"><a href="/projects/">See all my projects</a></p>
+      </section>
 
-      <article class="block">
-        <h3>Content design leadership for a new public body</h3>
-        <p class="client">Infected Blood Compensation Authority (IBCA)</p>
-        <div class="prose">
-          <p>I was part of the founding discovery team that designed how the service would work and became IBCA’s first content designer. I wrote the early content guidelines that shaped how IBCA speaks and writes to people making claims, based on user research, GDS standards and trauma-informed design.</p>
-          <p>As the content team grew, I worked with new designers and helped embed ways of working. In my final six months, I was part of the policy team, turning government regulations into clear language guidance for claim managers. Throughout, I worked alongside IBCA’s product, clinical, legal and operational leads.</p>
-          <p><strong>Agency:</strong> <a href="https://public.digital">Public Digital</a></p>
-          <a class="casestudy" href="https://public.digital/pd-insights/client-stories/helping-the-infected-blood-compensation-authority-deliver-a-trauma-informed-service">
-            <span class="casestudy__label">Case study</span>
-            <span class="casestudy__title">Helping the Infected Blood Compensation Authority deliver a trauma-informed service</span>
-            <span class="casestudy__cta">Read it on Public Digital <span aria-hidden="true">→</span></span>
-          </a>
-        </div>
-      </article>
+      <div class="block"><hr class="divider"></div>
 
-      <article class="block">
-        <h3>Mobile UX content for a haemophilia research programme</h3>
-        <p class="client">Novo Nordisk</p>
-        <div class="prose">
-          <p>I developed UX content for a mobile app as part of a prototype sensor designed to help people with haemophilia test for bleeds at home. With a focus on clear language, I worked closely with the team at Novo Nordisk to make sure the app and sensor could easily be used by research participants.</p>
-          <p>I also worked on scripts for a series of tutorial videos that explained how to use both the app and sensor. Because research participants were to use the sensor at home and without support, the tutorials had to be clear, accessible and easy for them to find in the app.</p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Clear language guide to accessible outdoor spaces</h3>
-        <p class="client">The Wildlife Trusts</p>
-        <div class="prose">
-          <p>I worked with the ace Sarah Clarke on behalf of The Wildlife Trusts to write a guide that helps nature reserves create and manage accessible outdoor spaces.</p>
-          <p>Based on several weeks of user research, the guide gives landowners practical advice that can help them make changes right away. It also includes case studies and links to detailed research on specific topics, from maps and signage to trails and toilets. It’s written in clear language for a broad audience.</p>
-          <p>The guide is <a href="https://www.wildlifetrusts.org/news/new-guide-help-land-managers-welcome-visitors-space-everyone">published on The Wildlife Trusts website</a> and available to organisations across the UK who want to make their spaces more accessible.</p>
-          <p><strong>Partner:</strong> <a href="https://www.linkedin.com/in/sarah-clarke-1505a5133/">Sarah Clarke</a></p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Content strategy for a brand new area of GOV.UK</h3>
-        <p class="client">Department for Levelling Up, Housing and Communities (now MHCLG)</p>
-        <div class="prose">
-          <p>Following a year’s worth of research into the local plan-making process, I wrote a content strategy for a new area of GOV.UK dedicated to local plans. Specifically, these pages will feature guidance that helps local planning authorities create and update their plan.</p>
-          <p>The strategy includes user and business needs, content principles, governance processes and workflows, and a narrow selection of content types. It will provide the foundations for policymakers to work closely with a small team of user-centred designers as they collaborate on content.</p>
-          <p><strong>Agency:</strong> <a href="http://TPXimpact.com">TPXimpact</a></p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Redesigning the local plan-making process</h3>
-        <p class="client">Department for Levelling Up, Housing and Communities (now MHCLG)</p>
-        <div class="prose">
-          <p>For most of 2023 and early 2024, I was lead content designer on a series of alpha and discovery projects.</p>
-          <p>Part of a larger programme of digital transformation work, the aim was to make creating and publishing local plans faster and more accessible. I worked alongside service designers, interaction designers and subject matter experts from a specialist planning consultancy.</p>
-          <p>I mapped existing processes, developed multiple user journeys, defined and prioritised user needs, prototyped new concepts, and carried out user research with dozens of local planning authorities, proptech companies and residents.</p>
-          <p><strong>Agency:</strong> <a href="http://TPXimpact.com">TPXimpact</a></p>
-        </div>
-      </article>
+      <section class="block" aria-labelledby="kind">
+        <h2 id="kind">Kind words</h2>
+      </section>
+      <section class="block block--brand quotes quotes--home" aria-label="Kind words from clients and colleagues">
+          <p>“You really want to hire Iain. He’s an excellent content designer. And a joy to work with.”<br>
+          <strong>— Ann Kempster, TPXimpact</strong></p>
+          <p>“Iain comes with my strongest possible recommendation – 10/10.”<br>
+          <strong>— Chris Fleming, Public Digital</strong></p>
+          <p>“Iain is both an excellent content designer and a lovely person who is capable of leading teams and delivering quality work. If you’re looking to make your content better and more accessible he’s your man.”<br>
+          <strong>— David Ayre, FutureGov</strong></p>
+      </section>
+      <div class="block block--tight">
+        <p>I’ve worked with more than 45 organisations, from central government and the NHS to local councils and charities. <a href="/clients/">See my clients and colleagues</a>.</p>
+      </div>
 
       <div class="block"><hr class="divider"></div>
 
@@ -182,291 +151,15 @@
         </div>
       </section>
 
-      <div class="block"><hr class="divider"></div>
-
-      <!-- About -->
-      <div class="block"><h2>About me</h2></div>
-
-      <section class="block">
-        <div class="photo">
-          <picture>
-            <source type="image/webp" srcset="assets/images/about-720.webp 720w, assets/images/about-1080.webp 1080w, assets/images/about-1600.webp 1600w" sizes="(max-width: 736px) calc(100vw - 2rem), 36rem">
-            <img src="assets/images/about-1080.jpg" alt="Iain Broome headshot with an office background behind him. He is wearing a black t-shirt, glasses and a smile that suggests he may be tired of trying to take a good profile picture. In the background, slightly out of focus, there are shelves with books and other bits." title="Content designer, Iain Broome from Very Meta" width="1080" height="607" loading="lazy">
-          </picture>
-        </div>
-        <div class="prose">
-          <p>I am a freelance content designer and I founded Very Meta in 2017. Since then, I’ve worked on projects for a diverse collection of lovely clients. Most recently, I’ve taken senior and lead content design roles working on projects typically in the public and charity sectors.</p>
-          <p>I’m a big fan of making complex things sound simple and I’m a clear language specialist. But as you probably know, content design is about far more than words. So it’s handy that I also enjoy getting my teeth into user research, prototyping, journey mapping and all the other gubbins needed to make services work well.</p>
-          <p>One of the great things about working with public sector teams is I often get to pass on the stuff I know, so they can do it themselves. That might mean some good listening on my part to make sure they get the right content strategy, guidelines or even people in place. But it can also mean hands-on content work or plain English training that helps build their practical skills.</p>
-          <p>What am I like to work with? The feedback I often receive suggests I’m calm, positive, always open and generally very optimistic about designing content that really helps people.</p>
-        </div>
-      </section>
-
-      <div class="block"><hr class="divider"></div>
-
-      <!-- Kind words -->
-      <div class="block"><h2>Kind words</h2></div>
-
-      <section class="block block--brand columns">
-        <div class="quotes">
-          <p>“You really want to hire Iain. He’s an excellent content designer. And a joy to work with.”<br>
-          <strong>— Ann Kempster, TPXimpact</strong></p>
-          <p>“Iain comes with my strongest possible recommendation – 10/10.”<br>
-          <strong>— Chris Fleming, Public Digital</strong></p>
-          <p>“Thanks for your help laying the groundwork. A few times you’ve been used as an example of what good collaboration feels like. You have been held up as an exemplar of a great contractor.”<br>
-          <strong>— Client at Essex County Council</strong></p>
-          <p>“I can confirm that Iain repped the team with his usual blend of élan, emotional intel, and lolz.”<br>
-          <strong>— Gaz Aston, design royalty</strong></p>
-        </div>
-        <div class="quotes">
-          <p>“Been an absolute pleasure working with Iain for the last year. Snap him up for all your content strategy and content design needs. Amazing addition to any team.”<br>
-          <strong>— Stefan Webb, TPXimpact</strong></p>
-          <p>“Iain is both an excellent content designer and a lovely person who is capable of leading teams and delivering quality work. If you’re looking to make your content better and more accessible he’s your man.”<br>
-          <strong>— David Ayre, FutureGov</strong></p>
-          <p>“It was a pleasure working with you on this podcast Iain. They’re great, and their honesty is a testament to the relationships you so naturally build with people. Thank you!”<br>
-          <strong>— Rachel Sherrington, Kinship</strong></p>
-        </div>
-      </section>
-
-      <div class="block block--divider-md"><hr class="divider"></div>
-
-      <!-- Clients -->
-      <div class="block"><h2>Clients and colleagues</h2></div>
-
-      <div class="block block--tight">
-        <p>Here are some of the organisations I’ve written, designed and produced content both for and with over the years, grouped by sector.</p>
-      </div>
-
-      <div class="block sectors">
-        <section class="sector">
-          <h3>Government and public bodies <span class="sector__count" aria-hidden="true">6</span></h3>
-          <ul class="chips">
-            <li>BBC</li>
-            <li>Cabinet Office</li>
-            <li>Government of Kyiv</li>
-            <li>HM Land Registry</li>
-            <li>Infected Blood Compensation Authority (IBCA)</li>
-            <li>Ministry of Housing, Communities and Local Government (formerly DLUHC)</li>
-          </ul>
-        </section>
-        <section class="sector">
-          <h3>Local councils <span class="sector__count" aria-hidden="true">7</span></h3>
-          <ul class="chips">
-            <li>Bradford Council</li>
-            <li>Buckinghamshire Council</li>
-            <li>Essex County Council</li>
-            <li>Kingston Council</li>
-            <li>North and West Northamptonshire Councils</li>
-            <li>North East Lincolnshire Council</li>
-            <li>Sheffield City Council</li>
-          </ul>
-        </section>
-        <section class="sector">
-          <h3>Healthcare <span class="sector__count" aria-hidden="true">6</span></h3>
-          <ul class="chips">
-            <li>NHS Blood and Transplant</li>
-            <li>NHS England</li>
-            <li>Novo Nordisk</li>
-            <li>Novozymes</li>
-            <li>West Wakefield Health</li>
-            <li>Westfield Health</li>
-          </ul>
-        </section>
-        <section class="sector">
-          <h3>Charities and non-profits <span class="sector__count" aria-hidden="true">10</span></h3>
-          <ul class="chips">
-            <li>A.P. Møller Foundation</li>
-            <li>Danish Design Council</li>
-            <li>Design Council</li>
-            <li>Eden Project</li>
-            <li>Good Things Foundation</li>
-            <li>Kinship</li>
-            <li>Lost Dot</li>
-            <li>Save the Children</li>
-            <li>Sheffield Digital</li>
-            <li>The Wildlife Trusts</li>
-          </ul>
-        </section>
-        <section class="sector">
-          <h3>Education <span class="sector__count" aria-hidden="true">4</span></h3>
-          <ul class="chips">
-            <li>Cornerstones Education</li>
-            <li>Learndirect</li>
-            <li>Sheffield Hallam University</li>
-            <li>University of Sheffield</li>
-          </ul>
-        </section>
-        <section class="sector">
-          <h3>Commercial <span class="sector__count" aria-hidden="true">9</span></h3>
-          <ul class="chips">
-            <li>Bang &amp; Olufsen</li>
-            <li>EcoTree</li>
-            <li>Facebook</li>
-            <li>John Smedley</li>
-            <li>Maersk</li>
-            <li>Morrisons</li>
-            <li>Perform Green</li>
-            <li>Taxi for Email</li>
-            <li>TribePad</li>
-          </ul>
-        </section>
-        <section class="sector">
-          <h3>Agencies and digital partners <span class="sector__count" aria-hidden="true">7</span></h3>
-          <ul class="chips">
-            <li>Content OD</li>
-            <li>FutureGov</li>
-            <li>Public Digital</li>
-            <li>Studio C</li>
-            <li>TPXimpact</li>
-            <li>The Workshop</li>
-            <li>Yoomee</li>
-          </ul>
-        </section>
-      </div>
-
-      <div class="block"><hr class="divider"></div>
-
-      <!-- Previous projects -->
-      <div class="block"><h2>Previous projects</h2></div>
-
-      <article class="block">
-        <h3>Producing the Kinship Together podcast</h3>
-        <p class="client">Kinship</p>
-        <div class="prose">
-          <p>I produced a new podcast for the charity, Kinship, which features interviews with six kinship carers. I did the whole shebang, from planning and interviewing to editing and publishing. To help promote the show, I took some of the best audio clips and turned them into short video content ideal for Kinship’s social channels.</p>
-          <p><a href="https://compass.kinship.org.uk/connect-with-other-kinship-carers/kinship-together-podcast">Listen to Kinship Together</a></p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Advice and guidance content for kinship carers</h3>
-        <p class="client">Kinship</p>
-        <div class="prose">
-          <p>Over seven months, I researched and wrote detailed advice content for a new website from Kinship, the leading charity for kinship carers in England and Wales. I had to work closely with Kinship’s fantastic team of advisers to make sure the guidance was accurate and legally sound, but also written in clear language.</p>
-          <p><a href="https://kinship.org.uk/support-and-advice/advice-and-information/">Visit the guidance section of the Kinship website</a></p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Content strategy to embed human-centred design principles</h3>
-        <p class="client">NHS Blood and Transplant</p>
-        <div class="prose">
-          <p>I spent two months working with NHS Blood and Transplant to produce a content and communications plan that would help the organisation make human-centred design (HCD) a key part of its strategy over the next five years. The plan included new information architecture and content to be published on NHS Blood and Transplant’s internal SharePoint site. It also featured recommendations and a roadmap for developing content designed to build colleagues’ HCD skills and understanding.</p>
-          <p><strong>Agency:</strong> <a href="http://TPXimpact.com">TPXimpact</a></p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Alpha user-centred, open intranet</h3>
-        <p class="client">Essex County Council</p>
-        <div class="prose">
-          <p>I was lead content designer on a project to create an alpha version of an open intranet. The idea was to test the feasibility of an open-by-default platform available for anyone to see at any time, on any device.</p>
-          <p>Working with Essex’s in-house content design team, we prioritised key user journeys and developed riskiest assumptions to test with council staff. We then prototyped new information architecture and content for pages that showed an updated user journey for booking annual leave.</p>
-          <p>Our work passed its GDS service assessment and the intranet is well into its beta phase of development.</p>
-          <p><strong>Agency:</strong> <a href="http://TPXimpact.com">TPXimpact</a></p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Guidance and support website for special guardians</h3>
-        <p class="client">Buckinghamshire Council</p>
-        <div class="prose">
-          <p>I was part of a team that created a dedicated website featuring information and support for special guardians.</p>
-          <p>Working closely with the council’s advice team and a group of special guardians, we co-designed both the site’s information architecture and support content. I wrote more than 70 pages of plain English advice across nine common themes.</p>
-          <p>Since the site went live, the council has seen four times as many people seeking support compared with the previous year. Crucially, those guardians are making contact earlier too – before they are at crisis point.</p>
-          <p><strong>Agency:</strong> <a href="http://TPXimpact.com">TPXimpact</a></p>
-          <a class="casestudy" href="https://www.tpximpact.com/knowledge-hub/our-work/buckinghamshire-council-ready-to-care">
-            <span class="casestudy__label">Case study</span>
-            <span class="casestudy__title">Digital tools empowering residents to care for at-risk children</span>
-            <span class="casestudy__cta">Read it on TPXimpact <span aria-hidden="true">→</span></span>
-          </a>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Platform to help people build digital skills</h3>
-        <p class="client">Good Things Foundation</p>
-        <div class="prose">
-          <p>Funded by Google.org, Make It Click was a new platform that helped people independently improve their digital skills.</p>
-          <p>Good Things Foundation is the UK’s leading digital inclusion charity. It has Online Centres across the country and a fantastic online platform called Learn My Way, which helps people gain basic computer skills. Where Learn My Way is for people new to technology, Make It Click was about helping people build on what they know and make a positive change in their career.</p>
-          <p>As lead content designer, I developed the initial concept and tested it with learners to gather initial user needs. I went on to research, write and test all content on Make It Click.</p>
-          <p>The platform was one of a handful featured on GOV.UK at the beginning of the Covid-19 pandemic as a recommended source of digital skills learning content.</p>
-          <p>Sadly, Make It Click is no longer updated or maintained.</p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Turning eight council websites into two</h3>
-        <p class="client">North and West Northamptonshire Councils</p>
-        <div class="prose">
-          <p>A six-month project to turn eight borough council websites into two new unitary sites.</p>
-          <p>As part of a large, multidisciplinary team, I developed and tested content and wireframes for the new sites. That work included content types and patterns that would later form part of a new content strategy and style guide for both councils to follow.</p>
-          <p>Once the two sites went live, I continued to support two content designers, one from each council, to develop the strategy and systems that would see them migrate hundreds of pages of content.</p>
-          <p>As well as writing a new content strategy for the team, I developed training materials, including introductory workshops on plain English and content design.</p>
-          <p><strong>Agency:</strong> <a href="http://tpximpact.com">FutureGov</a></p>
-          <a class="casestudy" href="https://www.tpximpact.com/knowledge-hub/our-work/the-future-northants-programme">
-            <span class="casestudy__label">Case study</span>
-            <span class="casestudy__title">The Future Northants programme</span>
-            <span class="casestudy__cta">Read it on TPXimpact <span aria-hidden="true">→</span></span>
-          </a>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>A new user research insights library</h3>
-        <p class="client">HM Land Registry</p>
-        <div class="prose">
-          <p>I was content design lead on a six-week discovery project for HM Land Registry. We interviewed user researchers, designers and product owners to understand their process and how they currently share research. Using Airtable as a database and Carrd for the front end, we then created an alpha version of the library for the Land Registry team to start using and testing.</p>
-          <p><strong>Agency:</strong> <a href="http://tpximpact.com">FutureGov</a></p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Digital site notices and a planning playbook</h3>
-        <p class="client">Camden Council</p>
-        <div class="prose">
-          <p>This alpha project saw me create and test concepts for a new digital planning site notice.</p>
-          <p>I carried out user research with residents and the council’s planning team before developing a series of prototypes primarily for mobile. The aim was to create a more accessible, engaging site notice that could be used by everyone in the community.</p>
-          <p>Separately, I developed and tested the information architecture and content for a new Camden ‘planning playbook’.</p>
-          <p><a href="https://www.tpximpact.com/knowledge-hub/our-work/camden-council-digital-site-notice/">Read more about the project</a></p>
-          <p><strong>Agency:</strong> <a href="http://tpximpact.com">FutureGov</a></p>
-        </div>
-      </article>
-
-      <article class="block">
-        <h3>Eden Project Communities</h3>
-        <p class="client">Eden Project</p>
-        <div class="prose">
-          <p>I was senior producer and content lead on a project to build a new social action platform that celebrates communities around the UK. I ran an extensive discovery phase, which included surveying and interviewing key user groups and stakeholders across the country. I also carried out a full content audit, built wireframes and prototypes, then helped the team at Eden develop a new content strategy and systems for creating and maintaining content.</p>
-          <p><strong>Agency:</strong> <a href="http://yoomee.com">Yoomee</a></p>
-        </div>
-      </article>
-
-      <div class="block"><hr class="divider"></div>
-
-      <!-- Exciting extras -->
-      <div class="block"><h2>Exciting extras</h2></div>
-
-      <section class="block block--grey columns extras">
-        <div>
-          <p>I spent more than six years at The Workshop, a then top 100 agency in the UK according to Design Week. It’s where I earned my chops.</p>
-          <p>My podcast, <a href="http://wfyl.captivate.fm">Write for Your Life</a>, was downloaded more than 250,000 times. It was also featured in Apple’s ‘New and Noteworthy’ section of iTunes.</p>
-          <p>My debut novel, <a href="http://iainbroome.com/angelica">A is for Angelica</a>, was published by Legend Press in 2012 and lots of people liked it, including the Daily Mail and Time Out.</p>
-        </div>
-        <div>
-          <p>I was the founder, organiser and host of <a href="http://sheffieldcontent.club">Sheffield Content Club</a>. It was a regular meetup for my home city’s content creators, makers and planners.</p>
-          <p>I publish <a href="http://iainbroome.com/draft-mode">Draft Mode</a>, a newsletter about the writing process, publishing and being an author. It’s read by more than 1500 people.</p>
-          <p>I live in leafy Sheffield with my wife and four children. I like cycling around the Peak District and being part of the <a href="https://www.iainbroome.com/start-a-book-group/">coolest book club in town</a>.</p>
-        </div>
-      </section>
+      </main>
 
       <div class="block block--divider-lg"><hr class="divider"></div>
 
       <!-- Footer -->
       <footer class="block footer">
-        <a class="logo" href="https://verymeta.com/">
-          <img class="logo-light" src="assets/images/logo.png" alt="Very Meta home" width="80" height="44">
-          <img class="logo-dark" src="assets/images/logo-dark.png" alt="Very Meta home" width="80" height="44">
+        <a class="logo" href="/">
+          <img class="logo-light" src="/assets/images/logo.png" alt="Very Meta home" width="80" height="44">
+          <img class="logo-dark" src="/assets/images/logo-dark.png" alt="Very Meta home" width="80" height="44">
         </a>
         <p>Very Meta is the freelance home of content designer, Iain Broome (👋). I’m currently using my 20+ years’ experience on projects that aim to make public sector services better.</p>
         <p><strong>Email:</strong> <a href="mailto:iain@verymeta.com">iain@verymeta.com</a><br>
@@ -477,7 +170,7 @@
       </footer>
 
     </div>
-  </main>
+  </div>
 </div>
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
