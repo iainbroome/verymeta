@@ -650,3 +650,31 @@ strong {
     gap: 0.25rem 1.25rem;
   }
 }
+
+/* Home: round photo beside the intro */
+.intro-block {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.intro-avatar {
+  flex: 0 0 7.5rem;
+}
+
+.intro-avatar img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+@media (max-width: 736px) {
+  .intro-block {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .intro-avatar {
+    flex-basis: auto;
+    width: 6rem;
+  }
+}
